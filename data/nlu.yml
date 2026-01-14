@@ -1,0 +1,143 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: affirm
+  examples: |
+    - yes
+    - y
+    - indeed
+    - of course
+    - that sounds good
+    - correct
+
+- intent: deny
+  examples: |
+    - no
+    - n
+    - never
+    - I don't think so
+    - don't like that
+    - no way
+    - not really
+
+- intent: mood_great
+  examples: |
+    - perfect
+    - great
+    - amazing
+    - feeling like a king
+    - wonderful
+    - I am feeling very good
+    - I am great
+    - I am amazing
+    - I am going to save the world
+    - super stoked
+    - extremely good
+    - so so perfect
+    - so good
+    - so perfect
+
+- intent: mood_unhappy
+  examples: |
+    - my day was horrible
+    - I am sad
+    - I don't feel very well
+    - I am disappointed
+    - super sad
+    - I'm so sad
+    - sad
+    - very sad
+    - unhappy
+    - not good
+    - not very good
+    - extremly sad
+    - so saad
+    - so sad
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot?
+    - are you a human?
+    - am I talking to a bot?
+    - am I talking to a human?
+
+- intent: ask_current_weather
+  examples: |
+    - I'm about to leave. What's the weather at the moment?
+    - Quick! I'm leaving in a few minutes. How is the weather now?
+    - I need to know what the current weather is.
+    - Before i go, what's the weather at the moment?
+    - I'm in a hurry. Could you tell me the weather right now?I'm about to leave. What's the weather at the moment?
+
+
+- intent: ask_activity_weather
+  examples: |
+    - Will the weather be good for outdoor activities later?
+    - Will the weather be suitable for outdoor plans the next few hours?
+    - Can I go outside this afternoon?
+    - I would like to know if the weather will be good enough for outdoor plans the next hours?
+    - Will it be sunny enough for any plans in the next hours?
+    - Should I reschedule my outdoor plans the next hours?
+    - Will the weather be good for activities the upcoming hours?
+  
+    
+- intent: subscribe_newsletter
+  examples: |
+    - Please sign me up for daily weather updates.
+    - I would like to receive daily weather notifications.
+    - I want to subscribe for weather updates please.
+    - I would like you to subscribe me for weather notifications.
+    - Can i get daily weather updates? 
+
+- intent: city_information
+  examples: |
+    - Athens
+    - Thessaloniki
+    - Ioannina
+    - Chania
+    - Patra
+    - Volos
+    - Kavala
+
+- intent: email_information
+  examples: |
+    - experiment@gmail.com
+    - test@gmai.com
+    - rasa@gmail.com
+
+- intent: activity_information
+  examples: |
+    - I would like to go for a walk!
+    - I want to play basketball with my friends.
+    - I would love to have a picnic!
+    - I will probably go for swimming.
+    

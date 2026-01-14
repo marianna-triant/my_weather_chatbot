@@ -1,0 +1,57 @@
+version: "3.1"
+
+stories:
+
+- story: happy path
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_great
+  - action: utter_happy
+
+- story: sad path 1
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - action: utter_did_that_help
+  - intent: affirm
+  - action: utter_happy
+
+- story: sad path 2
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: mood_unhappy
+  - action: utter_cheer_up
+  - action: utter_did_that_help
+  - intent: deny
+  - action: utter_goodbye
+
+- story: current weather
+  steps:
+  - intent: ask_current_weather
+  - action: utter_ask_city
+  - intent: city_information
+  - action: action_get_current_weather
+
+- story: activity weather
+  steps:
+  - intent: ask_activity_weather
+  - action: utter_ask_city
+  - intent: city_information
+  - action: utter_ask_activity
+  - intent: activity_information
+  - action: action_get_activity_weather
+
+- story: subscribe newsletter
+  steps:
+  - intent: subscribe_newsletter
+  - action: utter_ask_city
+  - intent: city_information
+  - action: utter_ask_email
+  - intent: email_information
+  - action: action_subscribe_weather_newsletter
+  
+    
