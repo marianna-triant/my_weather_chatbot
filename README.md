@@ -2,7 +2,7 @@
 
 
 ## Domain & Motivation
-This chatbot operates in the weather domain with main goal to provide real-time weather information. The motivation behind this idea is that individuals often seek weather information for a variety of reasons, which allowed to easily identify three distinct scenarios in which the chatbot fulfills different functions.
+This chatbot operates in the weather domain with main goal to provide real-time weather information. The motivation behind this idea is that individuals often seek weather information for a variety of reasons, which allowed to easily identify three distinct scenarios in which the chatbot fulfills different functions. 
 
 
 ## Interaction Scenarios
@@ -21,6 +21,8 @@ The chatbot supports three task-oriented scenarios:
   The user subscribes to a daily weather summary via email.
   This scenario simulates task execution using predefined responses.
   Satisfies user's need for daily weather information.
+
+It should be noted that the chatbot provides weather information for a predefined set of seven Greek cities.
 
 
 ## Integrated Data Sources
@@ -101,7 +103,7 @@ To make this change permanent, add the line above to your ~/.bashrc file
    - User: I would like to receive daily weather notifications.
    - Bot: For which city?
    - User: Ioannina
-   - Bot: Please provide your email
+   - Bot: Please provide your email.
    - User: test@gmail.com
    - Bot: Thank you for your subscription!
           You will be receiving the following weather information for Ioannina every day at test@gmail.com. It includes:
